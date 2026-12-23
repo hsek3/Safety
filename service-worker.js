@@ -1,5 +1,5 @@
 /* Hanya menyimpan kerangka aplikasi & ikon. Data server (POST) tidak pernah di-cache. */
-const CACHE = 'safety-patrol-v2';
+const CACHE = 'safety-patrol-v3';
 const SHELL = ['./', 'index.html', 'style.css', 'script.js', 'api.js', 'xlsx.js', 'config.js', 'manifest.json',
   'assets/images/logo.png', 'assets/icons/icon-192.png', 'assets/icons/favicon.ico'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));

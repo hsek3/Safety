@@ -17,6 +17,7 @@ const Api = {
       });
       json = await res.json();
     } catch (e) {
+      console.error('Gagal menghubungi API:', e);
       throw Object.assign(new Error('Server tidak merespons. Status simpan belum pasti, tekan Simpan lagi (tidak akan dobel).'), { code: 'NETWORK' });
     } finally { clearTimeout(timer); }
     if (!json.ok) throw Object.assign(new Error(json.error), { code: json.code });
